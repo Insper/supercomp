@@ -79,6 +79,7 @@ nav:
         - "Guia MPI Santos Dumont": aulas/aula13/guia_mpi_sdumont.md
         - "Permissões" : teoria/permissoes.md
         - "Simulado": Exercicios/cuda/simulado.md
+        - "Avaliação Final": Exercicios/cuda/AF.md
  
  #       - "Gabarito AI": Exercicios/ai/index.md
  #       - "Heurísticas" : teoria/heuristicas.md
